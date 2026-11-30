@@ -6,6 +6,7 @@ compiler-inputs = ["cxx-compiler"]
 allow-stale-deps = true
 ci-pre-commit = false
 ci-schedule = "from-dependencies+17"
+set-env = { PLUGINS_MANIFEST_PATH = "{prefix}/share/plugins" }
 
 [[deps]]
 repo = "ecmwf/atlas"
